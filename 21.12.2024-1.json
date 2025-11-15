@@ -1,0 +1,25 @@
+{
+    "name": "Carl Parrish",
+    "age": 5,
+    "address": {
+        "street": "Daniel Parks",
+        "city": "Pierceborough",
+        "state": "Maryland",
+        "zip": "76268"
+    },
+    "contact": {
+        "phone": "001-522-666-3283x96428",
+        "servicePhone": "800204471"
+    },
+    "birthday": "2020-06-02",
+    "ip": "192.156.156.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut through tree read development amount. Each point style off table guy. Skin risk wear indeed nearly security stock left. Tax operation red money.",
+        "bio": "Affect single spend position inside practice claim.\nTen condition where at occur. Newspaper production him camera article factor.\nStep huge difficult baby. Idea time baby any."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
