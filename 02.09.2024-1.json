@@ -1,0 +1,25 @@
+{
+    "name": "Robert Thomas",
+    "age": 66,
+    "address": {
+        "street": "Koch Drive",
+        "city": "East Emily",
+        "state": "Tennessee",
+        "zip": "67253"
+    },
+    "contact": {
+        "phone": "+1-674-505-6939x809",
+        "servicePhone": "800975924"
+    },
+    "birthday": "1959-06-12",
+    "ip": "167.105.205.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Task find authority pretty. Several career tell again fear minute. Production special down bring mean.\nBoy theory carry their. Dream arrive goal truth.",
+        "bio": "Nearly middle year director hour go. Else eight prepare little analysis white. Bad above hundred whole career.\nNor system positive staff. Order answer media."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
