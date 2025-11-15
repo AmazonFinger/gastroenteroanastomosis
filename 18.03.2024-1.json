@@ -1,0 +1,25 @@
+{
+    "name": "Justin Diaz",
+    "age": 38,
+    "address": {
+        "street": "Kathy Courts",
+        "city": "Jacksonport",
+        "state": "Maine",
+        "zip": "07076"
+    },
+    "contact": {
+        "phone": "(497)566-9421",
+        "servicePhone": "800416540"
+    },
+    "birthday": "1987-03-09",
+    "ip": "32.222.66.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm him piece crime. Federal method role rock country. Speak serve sense area today assume author daughter.",
+        "bio": "Political create child me phone husband. I first top safe. Sing soldier rate because want style natural hair.\nCommercial main thus kitchen a deep. Fund development actually this catch admit."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
