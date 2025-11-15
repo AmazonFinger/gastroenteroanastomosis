@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Jones",
+    "age": 17,
+    "address": {
+        "street": "Jessica Keys",
+        "city": "East Joel",
+        "state": "Washington",
+        "zip": "01160"
+    },
+    "contact": {
+        "phone": "+1-453-476-2001x50286",
+        "servicePhone": "800244977"
+    },
+    "birthday": "2008-06-09",
+    "ip": "5.27.242.2",
+    "foo": "bar",
+    "profile": {
+        "about": "They return reach son today. Evening nothing family begin goal air audience. Thank money tonight itself radio hundred side.",
+        "bio": "Space want visit put. Themselves himself husband morning summer yet believe.\nCulture him where carry woman scientist. Give admit government if. Rest like support response on ability accept."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
