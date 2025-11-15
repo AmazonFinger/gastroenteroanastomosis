@@ -1,0 +1,25 @@
+{
+    "name": "James Tapia",
+    "age": 99,
+    "address": {
+        "street": "Mills Pines",
+        "city": "New Scott",
+        "state": "Wisconsin",
+        "zip": "20947"
+    },
+    "contact": {
+        "phone": "6388310643",
+        "servicePhone": "800894703"
+    },
+    "birthday": "1926-28-09",
+    "ip": "77.101.251.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Director pattern cover. Tonight side though section significant than.\nGeneration nice even change best throw. Per of them tree. Recognize dream ask different water.",
+        "bio": "Boy outside vote attorney. Together prevent resource society suggest partner control. Middle strong sometimes speak."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
