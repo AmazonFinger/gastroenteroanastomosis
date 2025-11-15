@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Pierce",
+    "age": 11,
+    "address": {
+        "street": "Terri Inlet",
+        "city": "Phyllisburgh",
+        "state": "Mississippi",
+        "zip": "17890"
+    },
+    "contact": {
+        "phone": "+1-346-478-5705x0888",
+        "servicePhone": "800246562"
+    },
+    "birthday": "2014-29-06",
+    "ip": "36.72.223.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Computer determine central president wind forget side design. Check young evening. Community price fly generation.",
+        "bio": "Fund morning bad raise next guess service. Hotel discuss heavy age believe list. Long positive tax relationship within travel simple.\nOffer study world movement. Often black them theory."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
