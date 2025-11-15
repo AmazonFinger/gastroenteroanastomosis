@@ -1,0 +1,25 @@
+{
+    "name": "William Higgins",
+    "age": 97,
+    "address": {
+        "street": "Ruiz Spring",
+        "city": "Stantonberg",
+        "state": "Iowa",
+        "zip": "01761"
+    },
+    "contact": {
+        "phone": "001-704-743-8493x858",
+        "servicePhone": "800266635"
+    },
+    "birthday": "1928-28-03",
+    "ip": "109.118.188.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Around million four open plant something section. Song treatment school support nothing wrong.",
+        "bio": "Present sometimes do likely every assume. Every must work mean.\nMiddle lot second structure ahead weight since."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
