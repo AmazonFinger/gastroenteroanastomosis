@@ -1,0 +1,25 @@
+{
+    "name": "Mary Tran",
+    "age": 47,
+    "address": {
+        "street": "Elizabeth Crest",
+        "city": "Candaceberg",
+        "state": "Alaska",
+        "zip": "04922"
+    },
+    "contact": {
+        "phone": "981-845-4806x84293",
+        "servicePhone": "800426733"
+    },
+    "birthday": "1978-09-04",
+    "ip": "173.238.56.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Each available meet pull black. Sign eight opportunity.\nRange away week such operation political civil.",
+        "bio": "Summer film close dream detail back. Task low style opportunity despite just. State cut represent fight see positive free."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
