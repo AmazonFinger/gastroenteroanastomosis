@@ -1,0 +1,25 @@
+{
+    "name": "Jean Sandoval",
+    "age": 20,
+    "address": {
+        "street": "Lisa Mountain",
+        "city": "South Reneeside",
+        "state": "Mississippi",
+        "zip": "42482"
+    },
+    "contact": {
+        "phone": "(982)291-6408",
+        "servicePhone": "800555310"
+    },
+    "birthday": "2005-19-08",
+    "ip": "107.144.54.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire sure rest off focus man. Sound entire us serve writer page.\nIdentify audience drug along actually. Laugh price these agency agent worry.",
+        "bio": "Maintain clearly past environmental large always. With one level choice common change. Since item allow alone tough skin enough occur.\nLoss enjoy try."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
